@@ -1,0 +1,454 @@
+{
+  "titulo": "Mein Tag von früh bis spät",
+  "vocabulario": {
+    "ich": ["ich", "yo"],
+    "heiße": ["heißen", "llamarse", "significar"],
+    "marta": ["Marta", "Marta (nombre propio)"],
+    "und": ["und", "y"],
+    "arbeite": ["arbeiten", "trabajar"],
+    "in": ["in", "en", "a, hacia (con acusativo)"],
+    "einem": ["ein", "un, una (dativo)"],
+    "büro": ["das Büro", "la oficina"],
+    "zürich": ["Zürich", "Zúrich"],
+    "heute": ["heute", "hoy"],
+    "erzähle": ["erzählen", "contar, narrar"],
+    "meinen": ["mein", "mi (acusativo masculino)"],
+    "alltag": ["der Alltag", "la vida cotidiana", "el día a día"],
+    "weil": ["weil", "porque"],
+    "bald": ["bald", "pronto"],
+    "eine": ["ein", "una (femenino)"],
+    "präsentation": ["die Präsentation", "la presentación"],
+    "halten": ["halten", "dar (una presentación)", "sostener, parar"],
+    "werde": ["werden", "(auxiliar de futuro)", "llegar a ser"],
+    "um": ["um", "a (hora)", "(parte separable de umsteigen)"],
+    "halb": ["halb", "medio, y media (halb sieben = seis y media)"],
+    "sieben": ["sieben", "siete"],
+    "klingelt": ["klingeln", "sonar, tocar el timbre"],
+    "mein": ["mein", "mi"],
+    "wecker": ["der Wecker", "el despertador"],
+    "aber": ["aber", "pero"],
+    "stehe": ["aufstehen", "levantarse", "estar de pie (stehen)"],
+    "nicht": ["nicht", "no"],
+    "sofort": ["sofort", "enseguida, inmediatamente"],
+    "auf": ["auf", "(parte separable de aufstehen, aufräumen)", "en, sobre, a"],
+    "zuerst": ["zuerst", "primero"],
+    "strecke": ["sich strecken", "estirarse"],
+    "mich": ["ich → mich", "me (pronombre reflexivo)"],
+    "im": ["in + dem", "en el, en la"],
+    "bett": ["das Bett", "la cama"],
+    "danach": ["danach", "después, luego"],
+    "gehe": ["gehen", "ir", "caminar"],
+    "ins": ["in + das", "en el, al"],
+    "bad": ["das Bad", "el baño"],
+    "dusche": ["sich duschen", "ducharse"],
+    "kurz": ["kurz", "breve, corto"],
+    "putze": ["putzen (sich die Zähne putzen)", "lavarse (los dientes)", "limpiar"],
+    "mir": ["ich → mir", "me (dativo reflexivo)"],
+    "die": ["die", "la, las"],
+    "zähne": ["der Zahn (Plural: die Zähne)", "los dientes"],
+    "dann": ["dann", "luego, entonces"],
+    "kämme": ["sich kämmen", "peinarse"],
+    "ziehe": ["sich anziehen / ausziehen", "vestirse / quitarse la ropa", "tirar (ziehen)"],
+    "an": ["an", "(parte separable de anziehen, anrufen, ankommen, anfangen)", "en, junto a"],
+    "schminke": ["sich schminken", "maquillarse"],
+    "ein": ["ein", "un (masculino/neutro)", "(parte separable de einschalten)"],
+    "bisschen": ["ein bisschen", "un poco"],
+    "uhr": ["die Uhr", "hora, en punto", "el reloj"],
+    "frühstücke": ["frühstücken", "desayunar"],
+    "der": ["der", "el (masculino)", "de la, a la (femenino, dativo)"],
+    "küche": ["die Küche", "la cocina"],
+    "esse": ["essen", "comer"],
+    "brot": ["das Brot", "el pan"],
+    "mit": ["mit", "con", "(parte separable de mitbringen)"],
+    "käse": ["der Käse", "el queso"],
+    "trinke": ["trinken", "beber"],
+    "einen": ["ein", "un (acusativo masculino)"],
+    "schwarzen": ["schwarz", "negro (acusativo masculino)"],
+    "kaffee": ["der Kaffee", "el café"],
+    "mann": ["der Mann", "el marido", "el hombre"],
+    "tom": ["Tom", "Tom (nombre propio)"],
+    "frühstückt": ["frühstücken", "desayuna"],
+    "später": ["spät -> später", "más tarde", "tarde"],
+    "als": ["als", "que (comparación)", "cuando"],
+    "er": ["er", "él"],
+    "erst": ["erst", "recién, solo a partir de"],
+    "acht": ["acht", "ocho"],
+    "anfängt": ["anfangen", "empezar, comenzar"],
+    "viertel": ["das Viertel", "cuarto (de hora)"],
+    "nach": ["nach", "después de, y (hora)", "hacia"],
+    "muss": ["müssen", "tener que"],
+    "beeilen": ["sich beeilen", "darse prisa"],
+    "bus": ["der Bus", "el autobús"],
+    "zwanzig": ["zwanzig", "veinte"],
+    "fährt": ["fahren", "ir (en vehículo)", "conducir"],
+    "nehme": ["nehmen", "tomar, coger"],
+    "meine": ["mein", "mi, mis (femenino/plural)"],
+    "tasche": ["die Tasche", "el bolso, la bolsa"],
+    "den": ["der", "el (acusativo masculino)"],
+    "schlüssel": ["der Schlüssel", "la llave"],
+    "verlasse": ["verlassen", "salir de, abandonar"],
+    "wohnung": ["die Wohnung", "el piso, el apartamento"],
+    "haltestelle": ["die Haltestelle", "la parada"],
+    "treffe": ["sich treffen", "quedar con, encontrarse"],
+    "oft": ["oft", "a menudo"],
+    "meiner": ["mein", "mi (dativo femenino)"],
+    "nachbarin": ["die Nachbarin", "la vecina"],
+    "anna": ["Anna", "Anna (nombre propio)"],
+    "wir": ["wir", "nosotros"],
+    "unterhalten": ["sich unterhalten", "conversar, charlar"],
+    "uns": ["wir → uns", "nos (pronombre reflexivo)"],
+    "über": ["über", "sobre, acerca de"],
+    "das": ["das", "el (neutro)", "lo"],
+    "wetter": ["das Wetter", "el tiempo (clima)"],
+    "obwohl": ["obwohl", "aunque, a pesar de que"],
+    "beide": ["beide", "ambos"],
+    "müde": ["müde", "cansado"],
+    "sind": ["sein", "son, estamos"],
+    "ist": ["sein", "es, está"],
+    "voller": ["voll -> voller", "más lleno"],
+    "gestern": ["gestern", "ayer"],
+    "deshalb": ["deshalb", "por eso"],
+    "setze": ["sich setzen", "sentarse"],
+    "am": ["an + dem", "el (día), en el", "(superlativo: am besten)"],
+    "bahnhof": ["der Bahnhof", "la estación de tren"],
+    "steige": ["umsteigen", "hacer transbordo", "subir (steigen)"],
+    "zug": ["der Zug", "el tren"],
+    "schneller": ["schnell -> schneller", "más rápido"],
+    "komme": ["kommen / ankommen", "venir / llegar"],
+    "jacke": ["die Jacke", "la chaqueta"],
+    "aus": ["aus", "(parte separable de ausziehen, ausruhen)", "de, desde"],
+    "letzte": ["letzt", "último, pasado"],
+    "woche": ["die Woche", "la semana"],
+    "habe": ["haben", "tener", "(auxiliar del Perfekt)"],
+    "verspätet": ["sich verspäten", "llegar tarde, retrasarse"],
+    "verspätung": ["die Verspätung", "el retraso"],
+    "hatte": ["haben", "tenía (pretérito)"],
+    "mache": ["machen", "hacer, preparar"],
+    "tee": ["der Tee", "el té"],
+    "schalte": ["einschalten", "encender"],
+    "computer": ["der Computer", "el ordenador"],
+    "lese": ["lesen", "leer"],
+    "mails": ["die Mail", "los correos electrónicos"],
+    "antworte": ["antworten", "responder"],
+    "wichtigsten": ["wichtig -> am wichtigsten", "los más importantes"],
+    "neun": ["neun", "nueve"],
+    "haben": ["haben", "tener"],
+    "besprechung": ["die Besprechung", "la reunión"],
+    "großen": ["groß", "grande (dativo)"],
+    "raum": ["der Raum", "la sala, el espacio"],
+    "chef": ["der Chef", "el jefe"],
+    "sagt": ["sagen", "decir"],
+    "müssen": ["müssen", "tener que, deber"],
+    "arbeiten": ["arbeiten", "trabajar"],
+    "kunde": ["der Kunde", "el cliente"],
+    "ungeduldig": ["ungeduldig", "impaciente"],
+    "neben": ["neben", "al lado de, junto a"],
+    "kollegin": ["die Kollegin", "la compañera de trabajo"],
+    "julia": ["Julia", "Julia (nombre propio)"],
+    "machen": ["machen", "hacer"],
+    "plan": ["der Plan", "el plan"],
+    "für": ["für", "para, por"],
+    "nächste": ["nächst", "próximo, siguiente"],
+    "montag": ["der Montag", "el lunes"],
+    "zeigen": ["zeigen", "mostrar, presentar"],
+    "dienstag": ["der Dienstag", "el martes"],
+    "wird": ["werden", "(auxiliar de futuro)", "llegar a ser"],
+    "kunden": ["der Kunde", "el cliente (acusativo)"],
+    "anrufen": ["anrufen", "llamar por teléfono"],
+    "zwölf": ["zwölf", "doce"],
+    "mittagspause": ["die Mittagspause", "la pausa del mediodía"],
+    "kantine": ["die Kantine", "el comedor, la cantina"],
+    "menü": ["das Menü", "el menú"],
+    "günstiger": ["günstig -> günstiger", "más barato"],
+    "restaurant": ["das Restaurant", "el restaurante"],
+    "essen": ["das Essen / essen", "la comida", "comer"],
+    "schmeckt": ["schmecken", "saber (a), tener buen sabor"],
+    "genauso": ["genauso", "igual de, tan"],
+    "gut": ["gut", "bueno, bien"],
+    "wie": ["wie", "como", "cómo"],
+    "dort": ["dort", "allí"],
+    "dem": ["der / das", "el (dativo)"],
+    "ruhe": ["sich ausruhen", "descansar"],
+    "zehn": ["zehn", "diez"],
+    "minuten": ["die Minute", "los minutos"],
+    "noch": ["noch", "todavía, otro más", "noch einmal: otra vez"],
+    "telefoniere": ["telefonieren", "hablar por teléfono"],
+    "gespräch": ["das Gespräch", "la conversación, la llamada"],
+    "kompliziert": ["kompliziert", "complicado"],
+    "fehler": ["der Fehler", "el error"],
+    "rechnung": ["die Rechnung", "la factura"],
+    "geärgert": ["sich ärgern", "enfadarse (participio)"],
+    "alles": ["alles", "todo"],
+    "ordnung": ["die Ordnung", "el orden", "in Ordnung: bien, en orden"],
+    "drei": ["drei", "tres"],
+    "rufe": ["anrufen", "llamar por teléfono"],
+    "bank": ["die Bank", "el banco"],
+    "termin": ["der Termin", "la cita"],
+    "konto": ["das Konto", "la cuenta bancaria"],
+    "neues": ["neu", "nuevo (acusativo neutro)"],
+    "brauche": ["brauchen", "necesitar"],
+    "guten": ["gut", "buen (guten Tag: buenos días)"],
+    "tag": ["der Tag", "el día"],
+    "was": ["was", "qué"],
+    "kann": ["können", "poder"],
+    "sie": ["Sie", "usted", "ella, ellos"],
+    "tun": ["tun", "hacer"],
+    "möchte": ["mögen (möchten)", "querer, desear"],
+    "informieren": ["sich informieren", "informarse"],
+    "können": ["können", "poder"],
+    "morgen": ["morgen", "mañana", "la mañana"],
+    "kommen": ["kommen", "venir, llegar"],
+    "bringen": ["mitbringen", "traer (consigo)"],
+    "bitte": ["bitte", "por favor"],
+    "ihren": ["Ihr", "su (de usted, acusativo)"],
+    "pass": ["der Pass", "el pasaporte"],
+    "sehr": ["sehr", "muy"],
+    "danke": ["danke", "gracias"],
+    "wiederhören": ["Auf Wiederhören", "hasta luego (al teléfono)"],
+    "fünf": ["fünf", "cinco"],
+    "fühle": ["sich fühlen", "sentirse"],
+    "zufrieden": ["zufrieden", "satisfecho, contento"],
+    "zu": ["zu", "a, hacia", "zu Ende: al final"],
+    "ende": ["das Ende", "el final"],
+    "arbeit": ["die Arbeit", "el trabajo"],
+    "bin": ["sein", "soy, estoy", "(auxiliar del Perfekt)"],
+    "post": ["die Post", "correos, la oficina de correos"],
+    "zur": ["zu + der", "a la"],
+    "gegangen": ["gehen", "ido (participio)"],
+    "paket": ["das Paket", "el paquete"],
+    "abgeschickt": ["abschicken", "enviar (participio)"],
+    "heimweg": ["der Heimweg", "el camino a casa"],
+    "kaufe": ["kaufen", "comprar"],
+    "supermarkt": ["der Supermarkt", "el supermercado"],
+    "obst": ["das Obst", "la fruta"],
+    "milch": ["die Milch", "la leche"],
+    "äpfel": ["der Apfel (Plural: die Äpfel)", "las manzanas"],
+    "teurer": ["teuer -> teurer", "más caro"],
+    "nur": ["nur", "solo"],
+    "kilo": ["das Kilo", "el kilo"],
+    "kasse": ["die Kasse", "la caja"],
+    "bezahle": ["bezahlen", "pagar"],
+    "karte": ["die Karte", "la tarjeta"],
+    "kein": ["kein", "ningún, no (+ sustantivo)"],
+    "bargeld": ["das Bargeld", "el dinero en efectivo"],
+    "dabei": ["dabei haben", "llevar consigo"],
+    "hause": ["das Haus (zu Hause)", "casa (en casa)"],
+    "kocht": ["kochen", "cocina, cocinar"],
+    "schon": ["schon", "ya"],
+    "abendessen": ["das Abendessen", "la cena"],
+    "zusammen": ["zusammen", "juntos"],
+    "räumen": ["aufräumen", "ordenar, recoger"],
+    "abend": ["der Abend", "la tarde-noche"],
+    "sehe": ["fernsehen", "ver la televisión", "ver (sehen)"],
+    "fern": ["fernsehen", "(parte separable) ver la tele"],
+    "oder": ["oder", "o"],
+    "mutter": ["die Mutter", "la madre"],
+    "nachmittag": ["der Nachmittag", "la tarde"],
+    "beim": ["bei + dem", "en el, en casa de, con el"],
+    "arzt": ["der Arzt", "el médico"],
+    "rücken": ["der Rücken", "la espalda"],
+    "wehtut": ["wehtun", "doler"],
+    "schlafe": ["schlafen", "dormir"],
+    "besten": ["gut -> besser -> am besten", "el mejor", "am besten: lo mejor"],
+    "wenn": ["wenn", "cuando, si"],
+    "abends": ["abends", "por la tarde-noche, de noche"],
+    "weniger": ["wenig -> weniger", "menos"],
+    "mehr": ["viel -> mehr", "más"],
+    "wasser": ["das Wasser", "el agua"],
+    "gegen": ["gegen", "hacia (hora aproximada)", "contra"],
+    "wasche": ["sich waschen", "lavarse"],
+    "einmal": ["einmal", "una vez", "noch einmal: otra vez"],
+    "lege": ["sich legen", "acostarse, tumbarse"],
+    "freue": ["sich freuen", "alegrarse, tener ganas"],
+    "viel": ["viel", "mucho"],
+    "vorhabe": ["vorhaben", "tener planeado"],
+    "hoffe": ["hoffen", "esperar (tener esperanza)"],
+    "dass": ["dass", "que (conjunción)"],
+    "geht": ["gehen", "ir", "funcionar"],
+    "gute": ["gut", "buena"],
+    "nacht": ["die Nacht", "la noche"],
+    "bis": ["bis", "hasta"]
+  },
+  "parrafos": [
+    {
+      "de": "Ich heiße Marta und arbeite in einem Büro in Zürich.",
+      "es": "Me llamo Marta y trabajo en una oficina en Zúrich."
+    },
+    {
+      "de": "Heute erzähle ich meinen Alltag, weil ich bald eine Präsentation halten werde.",
+      "es": "Hoy cuento mi día a día, porque pronto daré una presentación."
+    },
+    {
+      "de": "Um halb sieben klingelt mein Wecker, aber ich stehe nicht sofort auf.",
+      "es": "A las seis y media suena mi despertador, pero no me levanto enseguida."
+    },
+    {
+      "de": "Zuerst strecke ich mich im Bett, danach stehe ich auf und gehe ins Bad.",
+      "es": "Primero me estiro en la cama, después me levanto y voy al baño."
+    },
+    {
+      "de": "Im Bad dusche ich mich kurz und putze mir die Zähne.",
+      "es": "En el baño me ducho rápido y me lavo los dientes."
+    },
+    {
+      "de": "Dann kämme ich mich, ziehe mich an und schminke mich ein bisschen.",
+      "es": "Luego me peino, me visto y me maquillo un poco."
+    },
+    {
+      "de": "Um sieben Uhr frühstücke ich in der Küche: Ich esse ein Brot mit Käse und trinke einen schwarzen Kaffee.",
+      "es": "A las siete desayuno en la cocina: como un pan con queso y bebo un café solo."
+    },
+    {
+      "de": "Mein Mann Tom frühstückt später als ich, weil er erst um acht Uhr anfängt.",
+      "es": "Mi marido Tom desayuna más tarde que yo, porque no empieza hasta las ocho."
+    },
+    {
+      "de": "Um Viertel nach sieben muss ich mich beeilen, weil der Bus um zwanzig nach sieben fährt.",
+      "es": "A las siete y cuarto tengo que darme prisa, porque el autobús sale a las siete y veinte."
+    },
+    {
+      "de": "Ich nehme meine Tasche und den Schlüssel, danach verlasse ich die Wohnung.",
+      "es": "Cojo mi bolso y la llave, después salgo del piso."
+    },
+    {
+      "de": "An der Haltestelle treffe ich mich oft mit meiner Nachbarin Anna.",
+      "es": "En la parada suelo quedar con mi vecina Anna."
+    },
+    {
+      "de": "Wir unterhalten uns über das Wetter, obwohl wir beide müde sind.",
+      "es": "Charlamos sobre el tiempo, aunque las dos estamos cansadas."
+    },
+    {
+      "de": "Der Bus ist heute voller als gestern, deshalb setze ich mich nicht.",
+      "es": "El autobús está hoy más lleno que ayer, por eso no me siento."
+    },
+    {
+      "de": "Am Bahnhof steige ich in den Zug um, der schneller ist als der Bus.",
+      "es": "En la estación hago transbordo al tren, que es más rápido que el autobús."
+    },
+    {
+      "de": "Um acht Uhr komme ich im Büro an und ziehe meine Jacke aus.",
+      "es": "A las ocho llego a la oficina y me quito la chaqueta."
+    },
+    {
+      "de": "Letzte Woche habe ich mich verspätet, weil der Bus Verspätung hatte.",
+      "es": "La semana pasada llegué tarde, porque el autobús tenía retraso."
+    },
+    {
+      "de": "Zuerst mache ich mir einen Tee, danach schalte ich den Computer ein.",
+      "es": "Primero me preparo un té, después enciendo el ordenador."
+    },
+    {
+      "de": "Ich lese meine Mails und antworte auf die wichtigsten.",
+      "es": "Leo mis correos y respondo a los más importantes."
+    },
+    {
+      "de": "Um neun Uhr haben wir eine Besprechung im großen Raum.",
+      "es": "A las nueve tenemos una reunión en la sala grande."
+    },
+    {
+      "de": "Mein Chef sagt: „Wir müssen schneller arbeiten, weil der Kunde ungeduldig ist.“",
+      "es": "Mi jefe dice: «Tenemos que trabajar más rápido, porque el cliente está impaciente»."
+    },
+    {
+      "de": "Ich setze mich neben meine Kollegin Julia, und wir machen einen Plan für nächste Woche.",
+      "es": "Me siento junto a mi compañera Julia y hacemos un plan para la próxima semana."
+    },
+    {
+      "de": "Am Montag werde ich die Präsentation zeigen, und am Dienstag wird Julia den Kunden anrufen.",
+      "es": "El lunes presentaré la presentación y el martes Julia llamará al cliente."
+    },
+    {
+      "de": "Um zwölf Uhr haben wir Mittagspause, und ich gehe mit Julia in die Kantine.",
+      "es": "A las doce tenemos la pausa del mediodía y voy con Julia al comedor."
+    },
+    {
+      "de": "Das Menü ist heute günstiger als im Restaurant, aber das Essen schmeckt genauso gut wie dort.",
+      "es": "El menú es hoy más barato que en el restaurante, pero la comida sabe igual de bien que allí."
+    },
+    {
+      "de": "Nach dem Essen ruhe ich mich zehn Minuten aus und trinke noch einen Kaffee.",
+      "es": "Después de comer descanso diez minutos y bebo otro café."
+    },
+    {
+      "de": "Um ein Uhr telefoniere ich mit einem Kunden, aber das Gespräch ist kompliziert.",
+      "es": "A la una hablo por teléfono con un cliente, pero la conversación es complicada."
+    },
+    {
+      "de": "Gestern habe ich mich über einen Fehler in der Rechnung geärgert, aber heute ist alles in Ordnung.",
+      "es": "Ayer me enfadé por un error en la factura, pero hoy todo está en orden."
+    },
+    {
+      "de": "Um drei Uhr rufe ich die Bank an, weil ich einen Termin für ein neues Konto brauche.",
+      "es": "A las tres llamo al banco, porque necesito una cita para una cuenta nueva."
+    },
+    {
+      "de": "„Guten Tag, Bank Zürich, was kann ich für Sie tun?“",
+      "es": "«Buenos días, Banco de Zúrich, ¿qué puedo hacer por usted?»"
+    },
+    {
+      "de": "„Ich möchte mich über ein Konto informieren und brauche einen Termin.“",
+      "es": "«Quisiera informarme sobre una cuenta y necesito una cita»."
+    },
+    {
+      "de": "„Sie können morgen um zehn Uhr kommen, und bringen Sie bitte Ihren Pass mit.“",
+      "es": "«Puede venir mañana a las diez y traiga su pasaporte, por favor»."
+    },
+    {
+      "de": "„Sehr gut, dann werde ich morgen um zehn Uhr kommen. Danke, auf Wiederhören!“",
+      "es": "«Muy bien, entonces vendré mañana a las diez. Gracias, ¡hasta luego!»"
+    },
+    {
+      "de": "Um fünf Uhr ist die Arbeit zu Ende, und ich fühle mich ein bisschen müde, aber zufrieden.",
+      "es": "A las cinco termina el trabajo y me siento un poco cansada, pero satisfecha."
+    },
+    {
+      "de": "Gestern bin ich nach der Arbeit zur Post gegangen und habe ein Paket abgeschickt.",
+      "es": "Ayer fui a correos después del trabajo y envié un paquete."
+    },
+    {
+      "de": "Auf dem Heimweg kaufe ich im Supermarkt Obst, Brot und Milch.",
+      "es": "De camino a casa compro en el supermercado fruta, pan y leche."
+    },
+    {
+      "de": "Die Äpfel sind heute teurer als letzte Woche, deshalb nehme ich nur ein Kilo.",
+      "es": "Las manzanas están hoy más caras que la semana pasada, por eso solo cojo un kilo."
+    },
+    {
+      "de": "An der Kasse bezahle ich mit Karte, weil ich kein Bargeld dabei habe.",
+      "es": "En la caja pago con tarjeta, porque no llevo dinero en efectivo."
+    },
+    {
+      "de": "Um halb sieben komme ich zu Hause an, und Tom kocht schon das Abendessen.",
+      "es": "A las seis y media llego a casa y Tom ya está preparando la cena."
+    },
+    {
+      "de": "Wir essen zusammen, und danach räumen wir die Küche auf.",
+      "es": "Cenamos juntos y después recogemos la cocina."
+    },
+    {
+      "de": "Am Abend sehe ich ein bisschen fern, oder ich rufe meine Mutter an.",
+      "es": "Por la noche veo un poco la tele o llamo a mi madre."
+    },
+    {
+      "de": "Morgen Nachmittag habe ich einen Termin beim Arzt, weil mein Rücken wehtut.",
+      "es": "Mañana por la tarde tengo cita con el médico, porque me duele la espalda."
+    },
+    {
+      "de": "Ich schlafe am besten, wenn ich abends weniger Kaffee und mehr Wasser trinke.",
+      "es": "Duermo mejor cuando por la noche bebo menos café y más agua."
+    },
+    {
+      "de": "Gegen zehn Uhr wasche ich mich noch einmal, putze mir die Zähne und lege mich ins Bett.",
+      "es": "Hacia las diez me lavo otra vez, me cepillo los dientes y me acuesto."
+    },
+    {
+      "de": "Ich freue mich auf morgen, obwohl ich viel vorhabe, und ich hoffe, dass alles gut geht.",
+      "es": "Tengo ganas de que llegue mañana, aunque tengo mucho planeado, y espero que todo vaya bien."
+    },
+    {
+      "de": "Gute Nacht und bis morgen!",
+      "es": "¡Buenas noches y hasta mañana!"
+    }
+  ]
+}

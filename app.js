@@ -7,7 +7,8 @@ const HISTORIAS = [
    ["Samstag auf dem Wochenmarkt","historia-03.json"],
    ["Eine intensive Woche","historia-04.json"],
    ["Ein Tag im Café","historia-05.json"],
-   ["Eine Padelstunde mit Marco","historia-06.json"]
+   ["Eine Padelstunde mit Marco","historia-06.json"],
+   ["Mein Tag von früh bis spät","historia-07.json"]
 ];
 
 const PARRAFOS_POR_PAGINA = 4;
